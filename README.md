@@ -1,3 +1,14 @@
+---
+title: API de riesgo de crédito
+emoji: 💳
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 8000
+license: mit
+short_description: Probabilidad de impago con seis modelos de ML (FastAPI)
+---
+
 # API de predicción de riesgo de crédito
 
 API REST hecha con **FastAPI** que calcula la **probabilidad de impago** de una solicitud de préstamo con seis modelos de *machine learning*. Es el backend de la demo interactiva de mi [portfolio](https://valentin-portfolio.streamlit.app).
